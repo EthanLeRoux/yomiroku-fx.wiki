@@ -2,14 +2,14 @@
 
 ## Code to change scene
 
- <code> public void switchScene(ActionEvent event) throws IOException {
+```java
+ public void switchScene(ActionEvent event) throws IOException {
         root = FXMLLoader.load(getClass().getResource("/com/yomiroku/yomiroku/newbookentry-view.fxml"));
         stage = (Stage)((Node)event.getSource()).getScene().getWindow();
         stage.setScene(new Scene(root));
         stage.show();
     }
-</code>
-
+```
 ## Explanation
 ### Stage
 Top level container/ The window for the javafx application.
